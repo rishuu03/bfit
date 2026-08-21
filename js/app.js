@@ -238,20 +238,19 @@ function initModals() {
 
     const bookingForm = document.getElementById('modal-booking-form');
     if (bookingForm) {
-        bookingForm.addEventListener('submit', async (e) => {
+        bookingForm.addEventListener('submit', (e) => {
             e.preventDefault();
             const name = document.getElementById('modal-name')?.value || 'Athlete';
             const phone = document.getElementById('modal-phone')?.value || '';
-            const service = document.getElementById('modal-service-type')?.value || 'trial';
+            const service = document.getElementById('modal-service-type')?.value || 'Free Trial Workout';
 
             closeBookingModal();
-            showToast(`CONFIRMED: Request logged for ${name}. Opening WhatsApp to send instant details...`);
+            showToast(`CONFIRMED: Request logged for ${name}. Opening WhatsApp...`);
             bookingForm.reset();
 
-            // Redirect directly to WhatsApp with pre-filled request!
             setTimeout(() => {
-                openWhatsAppDirect(`Hi B FIT Gym! I just booked a ${service} session on your website. Name: ${name}, Phone: ${phone}.`);
-            }, 1200);
+                openWhatsAppDirect(`Hi B FIT Gym Vellore! My name is ${name} (${phone}). I would like to book a ${service} session.`);
+            }, 1000);
         });
     }
 }
@@ -360,7 +359,7 @@ function initContactForm() {
     const form = document.getElementById('inquiry-form');
     if (!form) return;
 
-    form.addEventListener('submit', async (e) => {
+    form.addEventListener('submit', (e) => {
         e.preventDefault();
         const nameInput = document.getElementById('name');
         const phoneInput = document.getElementById('phone');
@@ -378,10 +377,9 @@ function initContactForm() {
         form.reset();
         showToast(`COMMAND RECEIVED, ${name.toUpperCase()}! Opening WhatsApp to connect directly with Katpadi HQ...`);
 
-        // Trigger WhatsApp Direct Chat
         setTimeout(() => {
-            openWhatsAppDirect(`Hi B FIT Gym Katpadi! My name is ${name}. Phone: ${phone}. Interested in: ${interest}. I'd like to get membership details.`);
-        }, 1200);
+            openWhatsAppDirect(`Hi B FIT Gym Vellore! My name is ${name} (${phone}). I am interested in ${interest}. Please send me details.`);
+        }, 1000);
     });
 }
 
@@ -420,13 +418,31 @@ function initActiveNavLinks() {
 }
 
 /* -------------------------------------------------------------
- * 8. WhatsApp AI Chatbot & Direct Redirection Engine
+ * 8. WhatsApp AI Chatbot & Clean Redirection Engine
  * ------------------------------------------------------------- */
 const GYM_WHATSAPP_NUMBER = "917418531231";
 
+/**
+ * Strips raw emojis and handles clean URL encoding ONCE to avoid %F0%9F%8F... percent-encoding glitches.
+ */
+function cleanTextForWhatsApp(text) {
+    if (!text) return "";
+    let clean = text;
+    try {
+        if (clean.includes('%')) {
+            clean = decodeURIComponent(clean);
+        }
+    } catch(e) {}
+    
+    // Remove complex emoji unicode surrogate pairs to ensure 100% clean plain text
+    clean = clean.replace(/[\u{1F600}-\u{1F64F}\u{1F300}-\u{1F5FF}\u{1F680}-\u{1F6FF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}]/gu, '');
+    return clean.replace(/\s+/g, ' ').trim();
+}
+
 function openWhatsAppDirect(customText = "") {
     const defaultMsg = "Hi B FIT Gym Vellore! I want to inquire about gym membership, 3 floors facility, and booking a trial.";
-    const textToSend = encodeURIComponent(customText || defaultMsg);
+    const rawText = customText ? cleanTextForWhatsApp(customText) : defaultMsg;
+    const textToSend = encodeURIComponent(rawText);
     const whatsappUrl = `https://wa.me/${GYM_WHATSAPP_NUMBER}?text=${textToSend}`;
     window.open(whatsappUrl, '_blank');
 }
@@ -443,7 +459,6 @@ function initWhatsAppBot() {
 
     if (!waTrigger || !waWidget) return;
 
-    // Toggle widget
     waTrigger.addEventListener('click', () => {
         waWidget.classList.toggle('hidden');
         if (!waWidget.classList.contains('hidden')) {
@@ -460,28 +475,27 @@ function initWhatsAppBot() {
     if (waDirectBtn) {
         waDirectBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            openWhatsAppDirect("Hi B FIT Gym! I'm chatting from your website. I want to inquire about 3-floor membership plans.");
+            openWhatsAppDirect("Hi B FIT Gym Vellore! I want to inquire about your 3-floor membership plans.");
         });
     }
 
-    // AI Chatbot Knowledgebase Response Logic
     function getBotResponse(userMsg) {
         const msg = userMsg.toLowerCase();
 
         if (msg.includes('trial') || msg.includes('free') || msg.includes('book')) {
-            return "🔥 Absolutely! We offer a **Free Trial Session** for new athletes. You can test all 3 floors including Heavy Iron and Cardio engines. Click below to confirm directly on WhatsApp!";
+            return "Absolutely! We offer a **Free Trial Session** for new athletes. You can test all 3 floors including Heavy Iron and Cardio engines. Click below to confirm directly on WhatsApp!";
         } else if (msg.includes('trainer') || msg.includes('coach') || msg.includes('jothi') || msg.includes('deva')) {
-            return "💪 Our Lead Coaches are **Coach Jothi** (Strength & Powerlifting) and **Coach Deva** (Physio & MetCon). We provide 1-on-1 personalized transformation blueprints!";
+            return "Our Lead Coaches are **Coach Jothi** (Strength & Powerlifting) and **Coach Deva** (Physio & MetCon). We provide 1-on-1 personalized transformation blueprints!";
         } else if (msg.includes('physio') || msg.includes('injury') || msg.includes('rehab')) {
-            return "🏥 We have a dedicated **On-Site Physiotherapy Clinic** on Floor 03. Every new member receives a Diagnostic Pre-Assessment for joint mobility and injury prevention!";
+            return "We have a dedicated **On-Site Physiotherapy Clinic** on Floor 03. Every new member receives a Diagnostic Pre-Assessment for joint mobility and injury prevention!";
         } else if (msg.includes('timing') || msg.includes('time') || msg.includes('hour') || msg.includes('open')) {
-            return "⏰ **Operational Hours**: Monday to Saturday, 6:00 AM to 9:00 PM. Sundays are reserved for active recovery & maintenance.";
+            return "Operational Hours: Monday to Saturday, 6:00 AM to 9:00 PM. Sundays are reserved for active recovery.";
         } else if (msg.includes('location') || msg.includes('where') || msg.includes('address') || msg.includes('katpadi')) {
-            return "📍 **Katpadi HQ, Vellore** (Coordinates: 12.9684° N, 79.1325° E). Located right in Katpadi with 3 dedicated specialized floors!";
+            return "Katpadi HQ, Vellore (Coordinates: 12.9684° N, 79.1325° E). Located right in Katpadi with 3 dedicated specialized floors!";
         } else if (msg.includes('price') || msg.includes('cost') || msg.includes('fee') || msg.includes('plan')) {
-            return "💳 We have Monthly, Quarterly, and Annual Elite Membership tiers. Contact our Katpadi HQ team directly on WhatsApp for today's active plan offers!";
+            return "We have Monthly, Quarterly, and Annual Elite Membership tiers. Contact our Katpadi HQ team directly on WhatsApp for today's active plan offers!";
         } else {
-            return "⚡ Thanks for reaching out! B Fit Gym Vellore features 3 floors of pure power, on-site physiotherapy, and elite strength coaches. Let's get you connected directly with our team on WhatsApp!";
+            return "Thanks for reaching out! B Fit Gym Vellore features 3 floors of pure power, on-site physiotherapy, and elite strength coaches. Let's get you connected directly with our team on WhatsApp!";
         }
     }
 
@@ -508,13 +522,15 @@ function initWhatsAppBot() {
             const botReply = getBotResponse(text);
             appendMessage('bot', botReply);
 
-            // Add direct WhatsApp CTA action button after bot reply
+            // Clean topic string for WhatsApp action button
+            const topic = cleanTextForWhatsApp(text);
+
             setTimeout(() => {
                 const actionDiv = document.createElement('div');
                 actionDiv.className = 'self-start my-1 max-w-[90%]';
                 actionDiv.innerHTML = `
-                    <button onclick="openWhatsAppDirect('Hi B FIT Gym! I was asking AI chatbot: ${encodeURIComponent(text)}')" class="bg-[#25D366] hover:bg-[#20bd5a] text-black font-label-sm font-bold text-[11px] px-3 py-2 uppercase tracking-wider flex items-center gap-1.5 sharp shadow-md transition-all">
-                        <span class="material-symbols-outlined text-sm">chat</span> Continue on WhatsApp (074185 31231)
+                    <button data-[#25D366] onclick="openWhatsAppDirect('Hi B FIT Gym Vellore! I would like to inquire about: ${topic}')" class="bg-[#25D366] hover:bg-[#20bd5a] text-black font-label-sm font-bold text-[11px] px-3 py-2 uppercase tracking-wider flex items-center gap-1.5 sharp shadow-md transition-all">
+                        <span class="material-symbols-outlined text-sm">chat</span> Continue on WhatsApp (+91 74185 31231)
                     </button>
                 `;
                 waMessages.appendChild(actionDiv);
