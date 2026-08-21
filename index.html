@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B Fit Gym Vellore - Elite Performance Fitness | 3 Floors & On-Site Physio</title>
+    <meta name="description" content="B Fit Gym Vellore is Katpadi's premier 3-floor fitness destination featuring dedicated weightlifting, cardio, CrossFit, calisthenics, and on-site physiotherapy clinic.">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN with design configuration) -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#131313",
+                        "on-background": "#e5e2e1",
+                        "surface": "#131313",
+                        "on-surface": "#e5e2e1",
+                        "on-surface-variant": "#e7bdb8",
+                        "surface-dim": "#131313",
+                        "surface-bright": "#3a3939",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-container": "#201f1f",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-highest": "#353534",
+                        "primary": "#ffb4ac",
+                        "on-primary": "#690007",
+                        "primary-container": "#e31c25",
+                        "on-primary-container": "#fffaf9",
+                        "inverse-primary": "#c00016",
+                        "primary-fixed": "#ffdad6",
+                        "secondary": "#c6c6c7",
+                        "secondary-container": "#454747",
+                        "on-secondary-container": "#b4b5b5",
+                        "outline": "#ae8884",
+                        "outline-variant": "#5d3f3c",
+                        "error": "#ffb4ab",
+                        "error-container": "#93000a"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px",
+                        "none": "0px",
+                        "sm": "0px",
+                        "md": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "section-gap": "100px"
+                    },
+                    fontFamily: {
+                        "body-md": ["Hanken Grotesk", "sans-serif"],
+                        "body-lg": ["Hanken Grotesk", "sans-serif"],
+                        "display-xl": ["Anton", "sans-serif"],
+                        "headline-lg": ["Anton", "sans-serif"],
+                        "headline-md": ["Anton", "sans-serif"],
+                        "label-sm": ["JetBrains Mono", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Kinetic Noir Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+
+<!-- =================================================================== -->
+<!-- TOP NAVIGATION BAR                                                  -->
+<!-- =================================================================== -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant transition-all duration-300" id="top-nav">
+    <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto">
+        <!-- Brand Logo & Name -->
+        <a href="#hero" class="flex items-center gap-4 group">
+            <img alt="B Fit Gym Vellore Logo" class="h-10 md:h-12 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq99MIiuf1RMtTn8StIYvYGkOMlwFiKzjh_qRG8MHRH5tAY_pLO-cU33s2jpHwCK3d-VR_32Tb_2f7nyFA82C8YwfJ5t3FeiR3FeZyX1fdSQXQOx-j9PKWi9nG1ObDIPpDerJm2ocuMrFDUozwFs-aTdO8PeXLLXZIN3jvWtVOLvx__isZFxhDx6DPCnl09wP1W5-uzp0_b6Fr2K3yhbykrvcPhJpTWRY7ZFMdznzn3sicMzzHH0eFnQ">
+            <span class="font-headline-md text-2xl md:text-3xl text-white tracking-tighter uppercase group-hover:text-primary-container transition-colors">B FIT</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="desktop-nav-link font-body-md text-on-surface-variant hover:text-white transition-colors py-1" href="#about">About</a>
+            <a class="desktop-nav-link font-body-md text-on-surface-variant hover:text-white transition-colors py-1" href="#facilities">3 Floors</a>
+            <a class="desktop-nav-link font-body-md text-on-surface-variant hover:text-white transition-colors py-1" href="#programs">Programs</a>
+            <a class="desktop-nav-link font-body-md text-on-surface-variant hover:text-white transition-colors py-1" href="#trainers">Trainers</a>
+            <a class="desktop-nav-link font-body-md text-on-surface-variant hover:text-white transition-colors py-1" href="#contact">Command Center</a>
+        </div>
+
+        <!-- Desktop Action CTA -->
+        <div class="hidden md:flex items-center gap-4">
+            <a href="https://wa.me/917418531231?text=Hi%20B%20FIT%20Gym%20Vellore!%20I%20am%20interested%20in%20membership%20details." target="_blank" class="font-label-sm text-xs bg-[#25D366]/20 text-[#25D366] hover:bg-[#25D366] hover:text-black border border-[#25D366] px-3 py-2 font-bold transition-all flex items-center gap-1.5 sharp">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg> WhatsApp
+            </a>
+            <button data-open-modal="booking" data-modal-type="trial" class="bg-primary-container text-on-primary-container font-headline-md text-lg px-6 py-2.5 uppercase tracking-wider hover:bg-inverse-primary transition-all duration-300 shadow-[0_0_15px_rgba(227,28,37,0.3)] hover:scale-105 sharp">
+                BOOK TRIAL
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu Trigger -->
+        <button id="mobile-menu-btn" class="md:hidden text-on-surface p-2 hover:text-primary-container transition-colors" aria-label="Open Mobile Menu">
+            <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+    </div>
+</nav>
+
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-drawer-overlay" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+<div id="mobile-drawer" class="fixed top-0 right-0 h-full w-4/5 max-w-sm bg-surface-container-lowest border-l border-outline-variant z-50 transform translate-x-full transition-transform duration-300 p-6 flex flex-col justify-between">
+    <div>
+        <div class="flex justify-between items-center mb-8 pb-4 border-b border-surface-variant">
+            <span class="font-headline-md text-2xl text-primary-container">B FIT</span>
+            <button id="mobile-menu-close" class="text-on-surface hover:text-primary-container">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+        </div>
+
+        <nav class="flex flex-col gap-6">
+            <a class="mobile-nav-link font-headline-md text-xl uppercase text-on-surface hover:text-primary-container transition-colors" href="#about">About Fortress</a>
+            <a class="mobile-nav-link font-headline-md text-xl uppercase text-on-surface hover:text-primary-container transition-colors" href="#facilities">3 Specialized Floors</a>
+            <a class="mobile-nav-link font-headline-md text-xl uppercase text-on-surface hover:text-primary-container transition-colors" href="#programs">Elite Programs</a>
+            <a class="mobile-nav-link font-headline-md text-xl uppercase text-on-surface hover:text-primary-container transition-colors" href="#trainers">Meet Trainers</a>
+            <a class="mobile-nav-link font-headline-md text-xl uppercase text-on-surface hover:text-primary-container transition-colors" href="#contact">Command Center</a>
+        </nav>
+    </div>
+
+    <div class="flex flex-col gap-4 border-t border-surface-variant pt-6">
+        <a href="https://wa.me/917418531231?text=Hi%20B%20FIT%20Gym!%20I%20want%20to%20chat%20on%20WhatsApp." target="_blank" class="font-headline-md text-lg text-[#25D366] flex items-center justify-center gap-2 border border-[#25D366] py-3 sharp">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg> WhatsApp Direct
+        </a>
+        <button data-open-modal="booking" data-modal-type="trial" class="w-full bg-primary-container text-white py-3 font-headline-md text-lg uppercase text-center sharp">
+            BOOK FREE TRIAL
+        </button>
+    </div>
+</div>
+
+<!-- =================================================================== -->
+<!-- MAIN CONTENT CANVAS                                                 -->
+<!-- =================================================================== -->
+<main class="flex-grow pt-20">
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- HERO SECTION                                                  -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="hero" class="relative min-h-[90vh] flex items-center pt-24 pb-16 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest overflow-hidden border-b border-surface-container">
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-cover bg-center opacity-40 mix-blend-luminosity transform scale-105 hover:scale-100 transition-transform duration-1000" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAfYMb-d2s2gQk7sWu1SuhsccBka1I8pHcNWvLZf7PXinRDkwCe-6YphDKD1NYdba9JfrjFvcasu01L48u28lehy5qWZiICFJSXi4ntJKAwkE5VDSXc8IZflwJ0KQHUxacjrGPbwfpLeJ-_VQgFp3Sxl35WhG8s7VSraibXheg-cQe9o27VjQ0HWBTUp2a98BPp_EhSEIEnurTEJMIby-sEb6VfOUd4w1YG4LqydW4HFb50HiPEp1udkw')"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-[1440px] mx-auto w-full grid md:grid-cols-12 gap-gutter">
+            <div class="md:col-span-9 flex flex-col justify-center">
+                <span class="font-label-sm text-xs md:text-sm text-primary-container uppercase tracking-widest mb-4 inline-block border border-primary-container px-3 py-1 bg-surface-container-lowest/60 w-max shadow-[0_0_10px_rgba(227,28,37,0.2)]">
+                    3 Floors of Pure Power • Katpadi, Vellore
+                </span>
+                <h1 class="font-display-xl text-4xl sm:text-6xl md:text-8xl text-white uppercase mb-6 tracking-tighter drop-shadow-lg leading-none">
+                    <span class="text-primary-container text-glow-red">ELITE</span> FITNESS DESTINATION
+                </h1>
+                <p class="font-body-lg text-lg md:text-xl text-on-surface-variant mb-10 max-w-2xl border-l-4 border-primary-container pl-6 bg-surface-container-highest/20 p-4">
+                    Premier 3-floor destination with dedicated heavy iron platforms, cardio engines, calisthenics rigs, and on-site professional physiotherapy.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button data-open-modal="booking" data-modal-type="trial" class="bg-primary-container text-on-primary-container font-headline-md text-xl px-8 py-4 uppercase tracking-wider hover:bg-inverse-primary transition-all duration-300 text-center flex items-center justify-center gap-3 group border border-primary-container relative overflow-hidden shadow-[0_0_20px_rgba(227,28,37,0.3)] sharp">
+                        <span class="relative z-10">Book a Free Trial</span>
+                        <span class="material-symbols-outlined relative z-10 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        <div class="absolute inset-0 bg-inverse-primary transform scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 z-0"></div>
+                    </button>
+                    <a href="https://wa.me/917418531231?text=Hi%20B%20FIT%20Gym!%20I%20am%20ready%20to%20view%20membership%20plans." target="_blank" class="bg-transparent text-[#25D366] font-headline-md text-xl px-8 py-4 uppercase tracking-wider border-2 border-[#25D366] hover:bg-[#25D366] hover:text-black transition-all duration-300 text-center sharp flex items-center justify-center gap-2">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg> WhatsApp Membership Plans
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- ABOUT SECTION (A FORTRESS)                                    -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="about" class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="aspect-square bg-surface-container border border-surface-container-highest relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBioJj1IAH0uT9YUAx1bM06LqzrL8xQ2av7D74MfJPApAv-ePURyJOV2Sv2V880nyTZM2LyK3jI498zHuXaZfbGQ-E2E0Qz_zCplKTGE-iQdDSreUSIUeMjW3gRTDTnDPSk6znjalSilY7AL2CokNafN1XSoSi32ojxS1BjW7Q6bwGK2JYiwfawoiDFGYTGwuot7VYjBx5UP2JnySIMcs5sQpwP04MW0nb8lBtMrQABdmxzZhX18-3fuQ')"></div>
+                    <div class="absolute inset-0 bg-gradient-to-tr from-background/90 via-transparent to-transparent"></div>
+                </div>
+
+                <div class="absolute -bottom-6 -right-6 bg-surface-container-lowest border-2 border-primary-container p-6 shadow-2xl hidden md:block w-52 sharp glow-red">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="material-symbols-outlined text-primary-container text-4xl filled">star</span>
+                        <span class="font-headline-md text-4xl text-white">4.4</span>
+                    </div>
+                    <p class="font-label-sm text-xs text-on-surface-variant uppercase tracking-wider">Member Rating (Katpadi)</p>
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest mb-2 block">Unmatched Facility</span>
+                    <h2 class="font-headline-lg text-4xl md:text-5xl uppercase text-white mb-4 leading-tight">
+                        More Than A Gym. <br><span class="text-primary-container text-glow-red">A Fortress.</span>
+                    </h2>
+                    <div class="w-24 h-1 bg-primary-container mb-6 shadow-[0_0_10px_rgba(227,28,37,0.5)]"></div>
+                    <p class="font-body-lg text-on-surface-variant">
+                        B Fit Gym Vellore offers an unparallelled 3 floors of dedicated training space. We reject generic fitness models, providing a raw industrial environment equipped with high-performance machinery, AC climate zones, and dedicated recovery suites.
+                    </p>
+                </div>
+
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4 p-4 bg-surface-container-low border border-surface-container hover:border-primary-container/60 transition-colors">
+                        <div class="bg-surface-container-highest p-3 border border-surface-variant text-primary-container">
+                            <span class="material-symbols-outlined text-3xl">medical_services</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-xl uppercase text-white mb-1">On-Site Physiotherapy</h3>
+                            <p class="font-body-md text-on-surface-variant">Professional joint mobility screening, injury prevention, dry needling, and sports rehabilitation.</p>
+                        </div>
+                    </li>
+
+                    <li class="flex items-start gap-4 p-4 bg-surface-container-low border border-surface-container hover:border-primary-container/60 transition-colors">
+                        <div class="bg-surface-container-highest p-3 border border-surface-variant text-primary-container">
+                            <span class="material-symbols-outlined text-3xl">ac_unit</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-xl uppercase text-white mb-1">Premium Amenities</h3>
+                            <p class="font-body-md text-on-surface-variant">Full air-conditioned training zones, eucalyptus steam rooms, and private shower facilities.</p>
+                        </div>
+                    </li>
+
+                    <li class="flex items-start gap-4 p-4 bg-surface-container-low border border-surface-container hover:border-primary-container/60 transition-colors">
+                        <div class="bg-surface-container-highest p-3 border border-surface-variant text-primary-container">
+                            <span class="material-symbols-outlined text-3xl">layers</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-xl uppercase text-white mb-1">3 Specialized Floors</h3>
+                            <p class="font-body-md text-on-surface-variant">Distinct levels designed specifically for heavy iron lifting, cardio endurance engines, and functional mobility.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- INTERACTIVE 3 FLOORS FACILITIES SECTION                        -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="facilities" class="py-section-gap bg-surface-container-lowest border-y border-surface-container px-margin-mobile md:px-margin-desktop">
+        <div class="max-w-[1440px] mx-auto">
+            <div class="mb-12 flex flex-col md:flex-row justify-between items-start md:items-end gap-6 border-b border-surface-variant pb-8">
+                <div>
+                    <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest block mb-2">3 Floors • 12,000+ Total Sq. Ft.</span>
+                    <h2 class="font-headline-lg text-4xl md:text-5xl uppercase text-white">
+                        Engineered For Excellence <br><span class="text-primary-container">3 Specialized Floors</span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                    <button data-floor="1" class="floor-tab-btn floor-tab-active font-headline-md text-lg px-6 py-3 border uppercase transition-all duration-300 sharp">
+                        Floor 01: Heavy Iron
+                    </button>
+                    <button data-floor="2" class="floor-tab-btn font-headline-md text-lg px-6 py-3 border border-surface-variant bg-surface-container text-on-surface-variant uppercase hover:border-primary-container transition-all duration-300 sharp">
+                        Floor 02: Cardio Engine
+                    </button>
+                    <button data-floor="3" class="floor-tab-btn font-headline-md text-lg px-6 py-3 border border-surface-variant bg-surface-container text-on-surface-variant uppercase hover:border-primary-container transition-all duration-300 sharp">
+                        Floor 03: Physio & Studio
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter bg-surface-container-low border border-surface-container p-6 md:p-10 items-center">
+                <div class="md:col-span-6 space-y-6">
+                    <div class="flex items-center gap-3">
+                        <span id="floor-badge" class="font-label-sm text-xs text-primary-container border border-primary-container px-3 py-1 bg-black uppercase">
+                            STRENGTH & HYPERTROPHY
+                        </span>
+                        <span id="floor-sqft" class="font-label-sm text-xs text-on-surface-variant">4,500 SQ. FT.</span>
+                        <span id="floor-temp" class="font-label-sm text-xs text-on-surface-variant hidden sm:inline">• CHILLED AC (18°C)</span>
+                    </div>
+
+                    <div>
+                        <h3 id="floor-title" class="font-headline-lg text-3xl md:text-4xl text-white uppercase tracking-tighter mb-2">
+                            FLOOR 01 — HEAVY IRON & POWER ZONE
+                        </h3>
+                        <p id="floor-subtitle" class="font-label-sm text-primary-container uppercase tracking-wider mb-4">The Foundation of Strength</p>
+                        <p id="floor-desc" class="font-body-lg text-on-surface-variant">
+                            Raw industrial floor dedicated to heavy compound lifting, powerlifting racks, Olympic weightlifting platforms, dumbbells up to 60kg, and custom Hammer Strength plate-loaded machinery.
+                        </p>
+                    </div>
+
+                    <div class="space-y-3 pt-4 border-t border-surface-variant">
+                        <h4 class="font-label-sm text-xs text-white uppercase tracking-widest">Key Floor Specs:</h4>
+                        <ul id="floor-features" class="space-y-2">
+                            <li class="flex items-center gap-3 text-on-surface font-body-md">
+                                <span class="w-2 h-2 bg-primary-container flex-shrink-0"></span>
+                                <span>12 Heavy Power Racks & Olympic Platforms</span>
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface font-body-md">
+                                <span class="w-2 h-2 bg-primary-container flex-shrink-0"></span>
+                                <span>Dumbbell Racks from 2.5kg to 60kg</span>
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface font-body-md">
+                                <span class="w-2 h-2 bg-primary-container flex-shrink-0"></span>
+                                <span>Deadlift Platforms with Calibrated Steel Plates</span>
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface font-body-md">
+                                <span class="w-2 h-2 bg-primary-container flex-shrink-0"></span>
+                                <span>Dedicated Belt Squat & Hack Squat Units</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4">
+                        <button data-open-modal="booking" data-modal-type="trial" class="bg-primary-container text-white px-8 py-3.5 font-headline-md text-lg uppercase tracking-wider hover:bg-inverse-primary transition-colors sharp">
+                            EXPLORE FLOOR 01 IN PERSON
+                        </button>
+                    </div>
+                </div>
+
+                <div class="md:col-span-6 h-[350px] md:h-[480px] relative border border-surface-variant overflow-hidden group">
+                    <img id="floor-img" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-all duration-700 filter grayscale contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBioJj1IAH0uT9YUAx1bM06LqzrL8xQ2av7D74MfJPApAv-ePURyJOV2Sv2V880nyTZM2LyK3jI498zHuXaZfbGQ-E2E0Qz_zCplKTGE-iQdDSreUSIUeMjW3gRTDTnDPSk6znjalSilY7AL2CokNafN1XSoSi32ojxS1BjW7Q6bwGK2JYiwfawoiDFGYTGwuot7VYjBx5UP2JnySIMcs5sQpwP04MW0nb8lBtMrQABdmxzZhX18-3fuQ" alt="Floor Facility View">
+                    <div class="absolute inset-0 power-card-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- PROGRAMS SECTION (BENTO GRID & DISCIPLINES)                   -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="programs" class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+        <div class="mb-12 flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
+            <div>
+                <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest block mb-2">Our Disciplines</span>
+                <h2 class="font-headline-lg text-4xl md:text-6xl uppercase text-white">
+                    Forged in <span class="text-primary-container text-glow-red">Iron</span>
+                </h2>
+                <p class="font-body-lg text-on-surface-variant mt-2 max-w-xl">
+                    Targeted disciplines engineered to break physical boundaries. Click any program to explore training schedules and protocols.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            
+            <div data-program-key="weight" class="md:col-span-2 relative min-h-[380px] border border-surface-container group overflow-hidden bg-surface-container-highest flex flex-col justify-end p-8 cursor-pointer">
+                <div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-60 group-hover:opacity-40 group-hover:scale-105 transition-all duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBs5GzIrOEWm8yzzOcnjwLG_4pupCb6M_DdecXJ5ZONaDOlT4KHAnCQgsSMZzG2yrA5Wk3S2RDJsytnzcTy4UQdCIaMPNiHAxiaspsGgEFGrjGNYFX7LD_gurVRjC4yARpN9o69O8I0L4NJz44njfX1u5815YKvmg6gKyQpuX7L37Fx_dVUGkkct47Ffr2vo-APQsxRyItnD5VNPYQGG0FqgA22CJPL5hnMt3GGKywVMe9bwZpGydI6JQ')"></div>
+                <div class="absolute inset-0 power-card-overlay"></div>
+                <div class="relative z-10">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="material-symbols-outlined text-primary-container text-3xl">fitness_center</span>
+                        <h3 class="font-headline-md text-3xl uppercase text-white tracking-tighter">Weight Training</h3>
+                    </div>
+                    <p class="font-body-md text-on-surface-variant max-w-lg mb-4">
+                        Master the fundamental lifts. Progressive overload protocols designed to build dense, functional muscle mass in a raw iron environment.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex gap-2">
+                            <span class="font-label-sm text-xs px-2.5 py-1 border border-surface-variant bg-background/80 text-on-surface-variant">STRENGTH</span>
+                            <span class="font-label-sm text-xs px-2.5 py-1 border border-surface-variant bg-background/80 text-on-surface-variant">HYPERTROPHY</span>
+                        </div>
+                        <span class="font-label-sm text-xs text-primary-container flex items-center gap-1 uppercase border-b border-primary-container group-hover:translate-x-1 transition-transform">
+                            Explore Program <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div data-program-key="crossfit" class="relative min-h-[380px] border border-surface-container group overflow-hidden bg-surface-container-highest flex flex-col justify-end p-6 cursor-pointer">
+                <div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-40 group-hover:opacity-30 group-hover:scale-105 transition-all duration-500" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAW0B2HpD_XTWnirf39KFY0cBFlBiIbQaaRpsFitGospSJndcOQ5sz-4-Xpwx8EDfA5J4duFULF8WSfeVvk9nICyZIin20badFo7PRimpiY_8hDZR8y_mIoRw6G1Y3UdK3J57_b278USFUsHJQ6s3JqtQT7vLk58pcaMJ-uvEi-wWkKwhQdpNtpNxjLyPAxvnlxO9RqwrrkLPCqvWI0j1JCWpsQdRHJCFHwV9bQTLrycv6Y7aQXRqrpWw')"></div>
+                <div class="absolute inset-0 power-card-overlay"></div>
+                <div class="relative z-10">
+                    <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest mb-1 block">MetCon Engine</span>
+                    <h3 class="font-headline-md text-2xl uppercase text-white mb-2">CrossFit</h3>
+                    <p class="font-body-md text-sm text-on-surface-variant mb-4">High-intensity functional movements and metabolic conditioning.</p>
+                    <span class="font-label-sm text-xs text-primary-container inline-flex items-center gap-1 uppercase border-b border-primary-container">
+                        Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </span>
+                </div>
+            </div>
+
+            <div data-program-key="calisthenics" class="relative min-h-[320px] border border-surface-container group overflow-hidden bg-surface-container-highest flex flex-col justify-end p-6 cursor-pointer">
+                <div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-40 group-hover:opacity-30 group-hover:scale-105 transition-all duration-500" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA5MYjJKavlZyLMrVQpQWYV_BTXRxenZMqsGcmVJaxfPa6Ephs-TGm1EaOQEumT4YqtrvR4iCigf2BM0oxL532UuflDYD1CUBu-lidXx2HhmQvAH8sjg_Z_RuxOFujMtMxAx6uee9ElLOBgMKV-VkkN4EUDhs8lel7yq6g1Ej0_3DHe7VgFY80BGoWGgatVSWrQxwaFNlAWwpW0PYLq70W31SjBekrc0H-jcruSRy7MV5C7zbiJN5BY-A')"></div>
+                <div class="absolute inset-0 power-card-overlay"></div>
+                <div class="relative z-10">
+                    <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest mb-1 block">Bodyweight Mastery</span>
+                    <h3 class="font-headline-md text-2xl uppercase text-white mb-2">Calisthenics</h3>
+                    <p class="font-body-md text-sm text-on-surface-variant mb-4">Gymnastic ring progressions, muscle-ups, and core rigidity.</p>
+                    <span class="font-label-sm text-xs text-primary-container inline-flex items-center gap-1 uppercase border-b border-primary-container">
+                        Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </span>
+                </div>
+            </div>
+
+            <div data-program-key="bootcamp" class="relative min-h-[320px] border border-surface-container group overflow-hidden bg-surface-container-highest flex flex-col justify-end p-6 cursor-pointer">
+                <div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-40 group-hover:opacity-30 group-hover:scale-105 transition-all duration-500" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCzqFC3Ae3C-6NlU9rfiMit96wMdMzQ-nrWV8--sp2lPItoXPLwOBbhZK6p1TW2eHfnoOYkSBqTPga_e4shWDtm1zfxd7TeyR1kQUxwLdg_8ptNg6dWIrrNbnFTj2D_YzadP8Xz_ByjxejBke-3JIbfRHEcWXuqI1WrejJzgruhMc7wQLa3u7H-4Up7OSYtMCgKv1Ol70EgDR2e2QwNXzPGSf0LwEcu7VWGBMCqdHuh_jHdI3CPh8W7vQ')"></div>
+                <div class="absolute inset-0 power-card-overlay"></div>
+                <div class="relative z-10">
+                    <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest mb-1 block">Group Conditioning</span>
+                    <h3 class="font-headline-md text-2xl uppercase text-white mb-2">Bootcamp</h3>
+                    <p class="font-body-md text-sm text-on-surface-variant mb-4">Kettlebell circuits, battle ropes, and team endurance.</p>
+                    <span class="font-label-sm text-xs text-primary-container inline-flex items-center gap-1 uppercase border-b border-primary-container">
+                        Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </span>
+                </div>
+            </div>
+
+            <div data-program-key="physio" class="relative min-h-[320px] border border-primary-container/80 group overflow-hidden bg-surface-container-highest flex flex-col justify-end p-6 cursor-pointer">
+                <div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-50 group-hover:opacity-40 transition-all duration-500" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB_RbVT0V92B6_wiNo17lZCtmS88Nakz0TKf0GpgbzIsUAowpM05Dy1YPcQFawxPcmemw_3JI1loFLOTaf4ipYhnpCNwQssg8LGKoO8uY72PShHAsgT4EUR67KYGiDLPTWshLeSmKuEwn-0JFUf5inoUKm6wUsWRxxXBWYAt892dZpGKaEipppcJX-9TvHpEGy9qzoSiiSQJRy5ezkVfe2bez49c5Qiv4OrjX3mrTT7QWx6g8jVbI1Nmg')"></div>
+                <div class="absolute inset-0 power-card-overlay"></div>
+                <div class="relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="material-symbols-outlined text-primary-container">health_and_safety</span>
+                        <h3 class="font-headline-md text-xl uppercase text-primary-container">Physiotherapy</h3>
+                    </div>
+                    <p class="font-body-md text-sm text-on-surface-variant mb-4">Injury screening, joint rehab, and biomechanical alignment.</p>
+                    <span class="font-label-sm text-xs text-white uppercase border-b border-primary-container inline-flex items-center gap-1">
+                        Book Assessment <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- TRAINERS & DIAGNOSTIC ASSESSMENT                              -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="trainers" class="py-section-gap bg-surface-container-lowest border-y border-surface-container px-margin-mobile md:px-margin-desktop">
+        <div class="max-w-[1440px] mx-auto">
+            <div class="mb-12">
+                <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest block mb-2">Architects of Power</span>
+                <h1 class="font-headline-lg text-4xl md:text-6xl uppercase tracking-tighter text-white">
+                    Elite <span class="text-primary-container text-glow-red">Engineers</span>
+                </h1>
+                <p class="font-body-lg text-on-surface-variant max-w-2xl mt-2">
+                    Our trainers don't just count reps. They deconstruct your movement, rebuild your mechanics, and forge raw performance.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-16">
+                
+                <div class="relative group h-[520px] bg-surface-container-low border border-surface-container overflow-hidden">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBT5l6q-2NzHcWmUMERtxROR2_bDPtrbD18HOZpwX49dO94RNOevzI9iRaYIDBRCir52G_QuZPj0TfmVeLonlzEPsYKaBdv_CF-w-7uBtyuEr0F9zHSaNdySzlhMqQg9BLGy6vh1v8KtWL0K6omDIKh9nUvUlPuOsucp1zv0Cct4bHtHGNgz7W5eauYsxStcQlVo1AJNEpw8WYACQMLNzHlcxqdI029co36fClREb3KpxrOgKDsn6QjA" alt="Coach Jothi">
+                    <div class="absolute inset-0 power-card-overlay flex flex-col justify-end p-8">
+                        <div class="mb-4">
+                            <span class="inline-block bg-black border border-primary-container text-primary-container px-3 py-1 font-label-sm text-xs uppercase mb-2">
+                                Lead Strength Coach
+                            </span>
+                            <h2 class="font-headline-lg text-4xl text-white uppercase tracking-tighter">Jothi</h2>
+                        </div>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-on-surface font-body-md text-sm">
+                                <span class="w-2 h-2 bg-primary-container mr-3"></span> Powerlifting Mechanics & Barbell Dynamics
+                            </li>
+                            <li class="flex items-center text-on-surface font-body-md text-sm">
+                                <span class="w-2 h-2 bg-primary-container mr-3"></span> Hypertrophy Periodization
+                            </li>
+                            <li class="flex items-center text-on-surface font-body-md text-sm">
+                                <span class="w-2 h-2 bg-primary-container mr-3"></span> Strongman Conditioning
+                            </li>
+                        </ul>
+                        <button data-open-modal="booking" data-modal-type="trainer" data-trainer="Jothi" class="inline-block border-2 border-primary-container text-primary-container text-center py-3 font-headline-md text-lg hover:bg-primary-container hover:text-white transition-colors uppercase w-full sharp">
+                            Book Session with Jothi
+                        </button>
+                    </div>
+                </div>
+
+                <div class="relative group h-[520px] bg-surface-container-low border border-surface-container overflow-hidden">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMG15acRPer9y5WmTQQ6fPNKGIyjSnipCdmwmEhVvgT3GR36lLySE-ZWOmItbuI_LSvMEnzB0Jg2K7GLOLhrDBPuEOmY1ybSrE64ArNLi41y_9yJ9uvlTHV-1sX83Cr36bDYLYB62CQCn8klqhzioZudm-33v1ZIZ9sjHGtYvcezr26Cdm-bDKJnH1M472VpRjwhjawCYZyHjULrE-wHgUruixmMejswOVYnVng6RUKDLuy4Me_indAw" alt="Coach Deva">
+                    <div class="absolute inset-0 power-card-overlay flex flex-col justify-end p-8">
+                        <div class="mb-4">
+                            <span class="inline-block bg-black border border-white text-white px-3 py-1 font-label-sm text-xs uppercase mb-2">
+                                Physio & Conditioning
+                            </span>
+                            <h2 class="font-headline-lg text-4xl text-white uppercase tracking-tighter">Deva</h2>
+                        </div>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-on-surface font-body-md text-sm">
+                                <span class="w-2 h-2 bg-primary-container mr-3"></span> Injury Rehabilitation & Clinical Screen
+                            </li>
+                            <li class="flex items-center text-on-surface font-body-md text-sm">
+                                <span class="w-2 h-2 bg-primary-container mr-3"></span> MetCon Architecture & Engine Building
+                            </li>
+                            <li class="flex items-center text-on-surface font-body-md text-sm">
+                                <span class="w-2 h-2 bg-primary-container mr-3"></span> Mobility & Joint Optimization
+                            </li>
+                        </ul>
+                        <button data-open-modal="booking" data-modal-type="trainer" data-trainer="Deva" class="inline-block border-2 border-white text-white text-center py-3 font-headline-md text-lg hover:bg-white hover:text-black transition-colors uppercase w-full sharp">
+                            Book Session with Deva
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="bg-surface-container-high border border-surface-container p-8 md:p-12 flex flex-col lg:flex-row gap-gutter items-center">
+                <div class="flex-1 space-y-6">
+                    <div class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-primary-container text-5xl">health_and_safety</span>
+                        <div>
+                            <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest">Mandatory Audit</span>
+                            <h3 class="font-headline-md text-2xl md:text-3xl uppercase text-white">Diagnostic Pre-Assessment</h3>
+                        </div>
+                    </div>
+                    <p class="font-body-lg text-on-surface-variant">
+                        Before we load the bar, we calibrate the machine. Our mandatory physiotherapy screening identifies asymmetries, structural weaknesses, and mobility limitations to prevent injuries before they happen.
+                    </p>
+
+                    <div class="space-y-3">
+                        <div class="bg-surface p-4 border-l-4 border-primary-container flex items-center gap-4">
+                            <span class="font-label-sm text-sm text-primary-container uppercase font-bold">STEP 01</span>
+                            <p class="font-body-md text-on-surface">Joint Mobility & Stability Screen</p>
+                        </div>
+                        <div class="bg-surface p-4 border-l-4 border-primary-container flex items-center gap-4">
+                            <span class="font-label-sm text-sm text-primary-container uppercase font-bold">STEP 02</span>
+                            <p class="font-body-md text-on-surface">FMS (Functional Movement Systems) Testing</p>
+                        </div>
+                        <div class="bg-surface p-4 border-l-4 border-primary-container flex items-center gap-4">
+                            <span class="font-label-sm text-sm text-primary-container uppercase font-bold">STEP 03</span>
+                            <p class="font-body-md text-on-surface">Customized Programming Blueprint</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button data-open-modal="booking" data-modal-type="physio" class="bg-primary-container text-white px-8 py-3.5 font-headline-md text-lg uppercase sharp hover:bg-inverse-primary transition-colors">
+                            BOOK PHYSIO PRE-ASSESSMENT
+                        </button>
+                    </div>
+                </div>
+
+                <div class="flex-1 w-full h-[360px] relative border border-surface-variant overflow-hidden">
+                    <img class="w-full h-full object-cover filter grayscale contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBooSNJKw6AYY2SM7OzDZYnaWwhIQN_IG8Xti9XkLpG6w5fZR6RQ58aWQ7auoDEOkpRK41McOOuvbocT3hON4xwm51S_ndpCOrtReJpKUMt7fkU6zY5O7U-OyMKYGYpULx_UOyqwACrti5K6oEaxeeta7TpqIPaDkA9jFIlRBhEq5_NZMuBLcL6DRXuLf8-srnQy6Nd77vDlJxqHyVU7EhMy7gOjSZ_1tfwKFWqsC2lJiV1Tm5bHXA7xQ" alt="Physiotherapy Diagnostic Assessment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- CONTACT & COMMAND CENTER SECTION                              -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="contact" class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto relative">
+        <div class="mb-12">
+            <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest block mb-2">Katpadi HQ</span>
+            <h1 class="font-display-xl text-4xl md:text-7xl uppercase mb-4 tracking-tighter">
+                Command <span class="text-primary-container text-glow-red">Center</span>
+            </h1>
+            <p class="font-body-lg text-on-surface-variant max-w-xl">
+                Ready to commit to your physical transformation? Contact us directly or visit our 3-floor facility in Katpadi.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+            
+            <div class="md:col-span-5 flex flex-col gap-6">
+                <!-- Direct Phone Line -->
+                <div class="bg-surface-container-lowest border-2 border-primary-container p-8 shadow-[0_0_30px_rgba(227,28,37,0.15)] hover:border-primary-container transition-colors">
+                    <p class="font-label-sm text-xs text-primary-container uppercase tracking-widest mb-2">Direct Phone Line</p>
+                    <a class="font-headline-lg text-3xl md:text-5xl text-white flex items-center gap-4 hover:text-primary-container transition-colors" href="tel:07418531231">
+                        <span class="material-symbols-outlined text-4xl text-primary-container filled">phone_in_talk</span>
+                        074185 31231
+                    </a>
+                </div>
+
+                <!-- Direct WhatsApp Card -->
+                <div class="bg-surface-container-lowest border-2 border-[#25D366] p-8 shadow-[0_0_20px_rgba(37,211,102,0.15)]">
+                    <p class="font-label-sm text-xs text-[#25D366] uppercase tracking-widest mb-2">Instant WhatsApp Chat</p>
+                    <a class="font-headline-lg text-2xl md:text-4xl text-white flex items-center gap-3 hover:text-[#25D366] transition-colors" href="https://wa.me/917418531231?text=Hi%20B%20FIT%20Gym!%20I%20want%20to%20chat%20directly%20with%20your%20team." target="_blank">
+                        <svg class="w-8 h-8 fill-[#25D366]" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg>
+                        +91 74185 31231
+                    </a>
+                </div>
+
+                <!-- Hours Card -->
+                <div class="bg-surface-container-lowest border border-surface-container p-8">
+                    <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest mb-4 block">Operational Hours</span>
+                    <div class="flex justify-between items-end border-b border-surface-variant pb-3 mb-3">
+                        <span class="font-body-lg text-on-surface-variant">Monday - Saturday</span>
+                        <span class="font-headline-md text-2xl text-white">6:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="flex justify-between items-end">
+                        <span class="font-body-lg text-on-surface-variant">Sunday</span>
+                        <span class="font-headline-md text-xl text-primary-container">RECOVERY / CLOSED</span>
+                    </div>
+                </div>
+
+                <!-- Contact Inquiry Form -->
+                <div class="bg-surface-container-lowest border border-surface-container p-8">
+                    <h2 class="font-headline-md text-2xl uppercase text-white mb-6">Inquire Now</h2>
+                    <form id="inquiry-form" class="flex flex-col gap-5">
+                        <div>
+                            <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1" for="name">Your Name</label>
+                            <input class="w-full bg-surface-container border-b-2 border-surface-variant focus:border-primary-container text-white px-4 py-3 outline-none transition-colors font-body-md sharp" id="name" type="text" placeholder="John Doe" required>
+                        </div>
+                        <div>
+                            <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1" for="phone">Phone Number</label>
+                            <input class="w-full bg-surface-container border-b-2 border-surface-variant focus:border-primary-container text-white px-4 py-3 outline-none transition-colors font-body-md sharp" id="phone" type="tel" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div>
+                            <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1" for="interest">Area of Interest</label>
+                            <select class="w-full bg-surface-container border-b-2 border-surface-variant focus:border-primary-container text-white px-4 py-3 outline-none transition-colors font-body-md sharp" id="interest">
+                                <option value="Membership Plans">General Membership</option>
+                                <option value="Personal Training">Personal Training with Coach</option>
+                                <option value="Physiotherapy Assessment">Physiotherapy & Rehab</option>
+                                <option value="CrossFit / Group">CrossFit & Group Classes</option>
+                            </select>
+                        </div>
+                        <button class="bg-primary-container text-white font-headline-md text-xl py-4 mt-2 hover:bg-inverse-primary transition-colors sharp shadow-[0_0_15px_rgba(227,28,37,0.3)]" type="submit">
+                            SUBMIT & CHAT ON WHATSAPP
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="md:col-span-7 flex flex-col gap-6">
+                <div class="h-[450px] md:h-full border border-surface-container relative bg-surface-container-lowest overflow-hidden shadow-[0_0_30px_rgba(227,28,37,0.1)] group">
+                    <img alt="B Fit Gym Katpadi Map Node" class="w-full h-full object-cover filter grayscale contrast-125 opacity-80 group-hover:scale-105 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7MZGy588Is6nmoSE7yLeHL4pFGkIyKzGsQwKm62suM7YzJ9atJZfomogCZZArtkg0zM-iBGJoWWxXG020B74RdKlj7AVDkbAAH4Yl_dBTrhSHA-FRjQW7FYHTnNWjHhduS5v28SWRjI4iX7vMuhpNt6xvhpAduhAZdsOE0uq84BlJL_mJfiT7_osVmKlkqui__ZczZlWBGnDHjIr730mSWresn1MX3lynNFVWYBCyhfjvjqo7tYUMgQ">
+                    
+                    <div class="absolute inset-0 power-card-overlay"></div>
+
+                    <div class="absolute bottom-8 left-8 right-8 bg-surface-container-lowest/90 backdrop-blur-md p-6 border-l-4 border-primary-container">
+                        <span class="font-label-sm text-xs text-primary-container tracking-widest uppercase block mb-1">LOCATION NODE</span>
+                        <h3 class="font-headline-md text-2xl uppercase text-white mb-1">KATPADI HQ, VELLORE</h3>
+                        <p class="font-body-md text-sm text-on-surface-variant mb-2">Katpadi, Vellore, Tamil Nadu, India</p>
+                        <p class="font-label-sm text-xs text-on-surface-variant opacity-80">COORDINATES: 12.9684° N, 79.1325° E</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- =================================================================== -->
+<!-- FLOATING WHATSAPP AI ASSISTANT WIDGET                               -->
+<!-- =================================================================== -->
+
+<!-- Floating Trigger Button -->
+<div class="fixed bottom-6 right-6 z-40 flex items-center gap-3">
+    <div class="hidden sm:block bg-surface-container-lowest/90 backdrop-blur-md border border-surface-variant text-white px-3 py-1.5 font-label-sm text-xs uppercase tracking-wider sharp shadow-lg animate-slide-down">
+        💬 Chat with B FIT AI
+    </div>
+    <button id="whatsapp-widget-btn" class="relative bg-[#25D366] hover:bg-[#20bd5a] text-black p-3.5 sharp shadow-[0_0_25px_rgba(37,211,102,0.4)] transition-all hover:scale-110 flex items-center justify-center" aria-label="Open WhatsApp AI Assistant">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg>
+        <span class="absolute -top-1 -right-1 w-3.5 h-3.5 bg-primary-container border-2 border-black rounded-full animate-ping"></span>
+        <span class="absolute -top-1 -right-1 w-3.5 h-3.5 bg-primary-container border-2 border-black rounded-full"></span>
+    </button>
+</div>
+
+<!-- WhatsApp AI Chat Modal Drawer Window -->
+<div id="whatsapp-chat-widget" class="fixed bottom-24 right-4 sm:right-6 z-40 w-[92vw] max-w-sm bg-surface-container-lowest border-2 border-[#25D366] sharp shadow-[0_0_40px_rgba(37,211,102,0.3)] hidden flex-col overflow-hidden animate-fade-in">
+    <!-- Chat Header -->
+    <div class="bg-surface-container-high p-4 border-b border-surface-variant flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <div class="relative">
+                <div class="w-10 h-10 bg-[#25D366]/20 border border-[#25D366] flex items-center justify-center text-[#25D366]">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg>
+                </div>
+                <span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-[#25D366] rounded-full border border-black"></span>
+            </div>
+            <div>
+                <h3 class="font-headline-md text-base text-white uppercase leading-none">B FIT AI Assistant</h3>
+                <span class="font-label-sm text-[10px] text-[#25D366] uppercase tracking-wider">Online 24/7 • Katpadi HQ</span>
+            </div>
+        </div>
+        <button id="whatsapp-chat-close" class="text-on-surface-variant hover:text-white">
+            <span class="material-symbols-outlined text-xl">close</span>
+        </button>
+    </div>
+
+    <!-- Messages Window -->
+    <div id="whatsapp-messages-container" class="p-4 h-72 overflow-y-auto flex flex-col gap-3 bg-surface-container-lowest/80 text-xs">
+        <div class="self-start bg-surface-container-high border border-surface-variant text-on-surface p-3 max-w-[90%] sharp">
+            <p class="font-body-md text-xs leading-relaxed">
+                🔥 Welcome to **B Fit Gym Vellore**! I am your AI assistant. Ask me anything about our 3 floors, personal training, physiotherapy, or timing.
+            </p>
+        </div>
+    </div>
+
+    <!-- Quick Prompt Chips -->
+    <div class="px-3 py-2 bg-surface-container-low border-t border-surface-variant flex flex-wrap gap-1.5">
+        <button class="wa-quick-chip font-label-sm text-[10px] bg-surface-container border border-surface-variant text-on-surface-variant hover:border-[#25D366] hover:text-[#25D366] px-2 py-1 transition-colors sharp">
+            🏋️ Free Trial
+        </button>
+        <button class="wa-quick-chip font-label-sm text-[10px] bg-surface-container border border-surface-variant text-on-surface-variant hover:border-[#25D366] hover:text-[#25D366] px-2 py-1 transition-colors sharp">
+            💪 Personal Training
+        </button>
+        <button class="wa-quick-chip font-label-sm text-[10px] bg-surface-container border border-surface-variant text-on-surface-variant hover:border-[#25D366] hover:text-[#25D366] px-2 py-1 transition-colors sharp">
+            🏥 Physio Clinic
+        </button>
+        <button class="wa-quick-chip font-label-sm text-[10px] bg-surface-container border border-surface-variant text-on-surface-variant hover:border-[#25D366] hover:text-[#25D366] px-2 py-1 transition-colors sharp">
+            ⏰ Timings
+        </button>
+    </div>
+
+    <!-- Chat Input Footer -->
+    <div class="p-3 bg-surface-container-high border-t border-surface-variant flex items-center gap-2">
+        <input id="whatsapp-user-input" type="text" placeholder="Type a message..." class="flex-1 bg-surface-container border border-surface-variant text-white px-3 py-2 text-xs outline-none focus:border-[#25D366] sharp">
+        <button id="whatsapp-send-btn" class="bg-[#25D366] text-black px-3 py-2 font-headline-md text-xs uppercase sharp hover:bg-[#20bd5a] transition-colors">
+            Send
+        </button>
+    </div>
+
+    <!-- Direct WhatsApp Action Banner -->
+    <div class="p-2 bg-black border-t border-surface-variant text-center">
+        <a id="whatsapp-direct-link" href="https://wa.me/917418531231" target="_blank" class="font-label-sm text-[10px] text-[#25D366] hover:underline uppercase tracking-wider flex items-center justify-center gap-1">
+            <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg>
+            Direct WhatsApp (+91 74185 31231)
+        </a>
+    </div>
+</div>
+
+<!-- =================================================================== -->
+<!-- BOOKING / TRIAL POPUP MODAL                                         -->
+<!-- =================================================================== -->
+<div id="booking-modal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden items-center justify-center p-4">
+    <div class="bg-surface-container-lowest border-2 border-primary-container max-w-lg w-full p-6 md:p-8 animate-fade-in sharp relative shadow-[0_0_40px_rgba(227,28,37,0.4)]">
+        <button class="close-modal-btn absolute top-4 right-4 text-on-surface-variant hover:text-white">
+            <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+
+        <div class="mb-6">
+            <span class="font-label-sm text-xs text-primary-container uppercase tracking-widest block mb-1">Kinetic Booking</span>
+            <h2 class="font-headline-lg text-3xl uppercase text-white">RESERVE YOUR SESSION</h2>
+        </div>
+
+        <form id="modal-booking-form" class="space-y-4">
+            <div>
+                <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1">Full Name</label>
+                <input id="modal-name" type="text" class="w-full bg-surface-container border border-surface-variant text-white px-4 py-3 outline-none focus:border-primary-container sharp" placeholder="Your Full Name" required>
+            </div>
+            <div>
+                <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1">Phone Number</label>
+                <input id="modal-phone" type="tel" class="w-full bg-surface-container border border-surface-variant text-white px-4 py-3 outline-none focus:border-primary-container sharp" placeholder="+91 98765 43210" required>
+            </div>
+            <div>
+                <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1">Session Type</label>
+                <select id="modal-service-type" class="w-full bg-surface-container border border-surface-variant text-white px-4 py-3 outline-none focus:border-primary-container sharp">
+                    <option value="trial">Free Trial Workout</option>
+                    <option value="trainer">Trainer Personal Session</option>
+                    <option value="physio">Physiotherapy Screening</option>
+                    <option value="general">Membership Plan Inquiry</option>
+                </select>
+            </div>
+            <div>
+                <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1">Preferred Time</label>
+                <select class="w-full bg-surface-container border border-surface-variant text-white px-4 py-3 outline-none focus:border-primary-container sharp">
+                    <option value="morning">Morning Slot (6:00 AM - 10:00 AM)</option>
+                    <option value="afternoon">Afternoon Slot (10:00 AM - 4:00 PM)</option>
+                    <option value="evening">Evening Slot (4:00 PM - 9:00 PM)</option>
+                </select>
+            </div>
+            <div>
+                <label class="font-label-sm text-xs text-on-surface-variant uppercase block mb-1">Notes / Specific Coach</label>
+                <input id="modal-notes" type="text" class="w-full bg-surface-container border border-surface-variant text-white px-4 py-3 outline-none focus:border-primary-container sharp" placeholder="e.g. Coach Jothi / Knee rehab">
+            </div>
+
+            <button type="submit" class="w-full bg-primary-container text-white py-4 font-headline-md text-xl uppercase tracking-wider hover:bg-inverse-primary transition-colors sharp mt-4 shadow-[0_0_20px_rgba(227,28,37,0.3)] flex items-center justify-center gap-2">
+                <span>CONFIRM & CHAT ON WHATSAPP</span>
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- =================================================================== -->
+<!-- PROGRAM DETAILS MODAL                                               -->
+<!-- =================================================================== -->
+<div id="program-modal" class="fixed inset-0 bg-black/85 backdrop-blur-md z-50 hidden items-center justify-center p-4">
+    <div class="bg-surface-container-lowest border border-surface-container max-w-2xl w-full p-6 md:p-8 animate-fade-in sharp relative overflow-hidden">
+        <button class="close-program-modal absolute top-4 right-4 text-on-surface-variant hover:text-white z-10">
+            <span class="material-symbols-outlined text-3xl">close</span>
+        </button>
+
+        <div class="relative h-[200px] mb-6 -mx-6 -mt-6 border-b border-surface-variant overflow-hidden">
+            <img id="prog-modal-img" class="w-full h-full object-cover opacity-60 filter grayscale" src="" alt="Program Header">
+            <div class="absolute inset-0 power-card-overlay"></div>
+            <div class="absolute bottom-4 left-6 z-10">
+                <span id="prog-modal-badge" class="font-label-sm text-xs text-primary-container border border-primary-container px-2.5 py-0.5 bg-black uppercase"></span>
+                <h2 id="prog-modal-title" class="font-headline-lg text-3xl text-white uppercase mt-1"></h2>
+            </div>
+        </div>
+
+        <div class="space-y-4">
+            <p id="prog-modal-desc" class="font-body-lg text-on-surface-variant"></p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 py-4 border-y border-surface-variant">
+                <div>
+                    <span class="font-label-sm text-xs text-primary-container uppercase block mb-1">SCHEDULE</span>
+                    <p id="prog-modal-schedule" class="font-body-md text-sm text-white"></p>
+                </div>
+                <div>
+                    <span class="font-label-sm text-xs text-primary-container uppercase block mb-1">INTENSITY LEVEL</span>
+                    <p id="prog-modal-intensity" class="font-body-md text-sm text-white"></p>
+                </div>
+                <div>
+                    <span class="font-label-sm text-xs text-primary-container uppercase block mb-1">KEY EQUIPMENT</span>
+                    <p id="prog-modal-equipment" class="font-body-md text-sm text-white"></p>
+                </div>
+            </div>
+
+            <div class="pt-2 flex justify-end gap-4">
+                <button class="close-program-modal border border-surface-variant text-on-surface-variant px-6 py-2.5 font-headline-md text-base uppercase hover:text-white">
+                    CLOSE
+                </button>
+                <button data-open-modal="booking" data-modal-type="trial" class="close-program-modal bg-primary-container text-white px-8 py-2.5 font-headline-md text-base uppercase hover:bg-inverse-primary sharp">
+                    BOOK TRIAL SESSION
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- =================================================================== -->
+<!-- FOOTER                                                              -->
+<!-- =================================================================== -->
+<footer class="w-full py-section-gap bg-surface-container-lowest border-t-2 border-primary-container px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter relative z-20 mt-auto">
+    <div class="md:col-span-1 flex flex-col justify-between">
+        <div>
+            <img alt="B Fit Gym Vellore Logo" class="h-16 w-auto object-contain mb-4 opacity-70 grayscale hover:grayscale-0 transition-all duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq99MIiuf1RMtTn8StIYvYGkOMlwFiKzjh_qRG8MHRH5tAY_pLO-cU33s2jpHwCK3d-VR_32Tb_2f7nyFA82C8YwfJ5t3FeiR3FeZyX1fdSQXQOx-j9PKWi9nG1ObDIPpDerJm2ocuMrFDUozwFs-aTdO8PeXLLXZIN3jvWtVOLvx__isZFxhDx6DPCnl09wP1W5-uzp0_b6Fr2K3yhbykrvcPhJpTWRY7ZFMdznzn3sicMzzHH0eFnQ">
+            <p class="font-headline-lg text-5xl text-white opacity-10 uppercase tracking-tighter">B FIT</p>
+        </div>
+        <p class="font-label-sm text-xs text-on-surface-variant mt-8">© 2024 B FIT GYM. ENGINEERED FOR ELITE PERFORMANCE.</p>
+    </div>
+
+    <div class="flex flex-col gap-4">
+        <h4 class="font-label-sm text-xs text-white font-bold uppercase mb-2 border-b border-surface-container pb-2">Social Channels</h4>
+        <a class="font-label-sm text-xs text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-2" href="#"><span class="material-symbols-outlined text-sm">open_in_new</span> Facebook</a>
+        <a class="font-label-sm text-xs text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-2" href="#"><span class="material-symbols-outlined text-sm">open_in_new</span> Instagram</a>
+        <a class="font-label-sm text-xs text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-2" href="#"><span class="material-symbols-outlined text-sm">open_in_new</span> YouTube</a>
+    </div>
+
+    <div class="flex flex-col gap-4">
+        <h4 class="font-label-sm text-xs text-white font-bold uppercase mb-2 border-b border-surface-container pb-2">Legal & Policies</h4>
+        <a class="font-label-sm text-xs text-on-surface-variant hover:text-primary-container transition-colors" href="#">Privacy Policy</a>
+        <a class="font-label-sm text-xs text-on-surface-variant hover:text-primary-container transition-colors" href="#">Terms of Service</a>
+        <a class="font-label-sm text-xs text-on-surface-variant hover:text-primary-container transition-colors" href="#">Gym Rules & Safety</a>
+    </div>
+
+    <div class="flex flex-col gap-4">
+        <h4 class="font-label-sm text-xs text-white font-bold uppercase mb-2 border-b border-surface-container pb-2">Katpadi HQ Location</h4>
+        <p class="font-body-md text-sm text-on-surface-variant">Katpadi, Vellore<br>Tamil Nadu, India</p>
+        <a href="https://wa.me/917418531231" target="_blank" class="font-body-md text-sm text-[#25D366] hover:underline mt-2 font-bold flex items-center gap-1">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l.399.634-1.157 4.228 4.332-1.136.569.341z"/></svg>
+            Mon-Sat: 6 AM - 9 PM
+        </a>
+    </div>
+</footer>
+
+<!-- Interactive Scripts -->
+<script src="js/app.js"></script>
+
+</body>
+</html>

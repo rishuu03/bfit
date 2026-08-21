@@ -1,0 +1,19 @@
+{
+  "name": "bfit-gym-vellore",
+  "version": "1.0.0",
+  "description": "B Fit Gym Vellore - Elite Performance Fitness & WhatsApp AI Integration",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": [
+    "gym",
+    "vellore",
+    "fitness",
+    "whatsapp-bot",
+    "vercel"
+  ],
+  "author": "B Fit Gym Vellore",
+  "license": "ISC"
+}

@@ -1,0 +1,10 @@
+# Node modules & Vercel build
+node_modules/
+.vercel/
+.env
+.env.local
+.DS_Store
+
+# Temporary logs & task files
+*.log
+.system_generated/
